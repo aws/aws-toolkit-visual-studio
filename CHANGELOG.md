@@ -1,3 +1,13 @@
+## 1.111.0.0 (2026-12-04)
+
+- **Bug Fix** AWS Transform for .NET: the checkpoint checkboxes in the Job Plan now show the same tooltip wording for a project and for a step, and say "checkpoint" like the rest of the view. Checkboxes that can't be changed now show a tooltip explaining why, for example an integration test project that can only be skipped from the chat, where they showed nothing before.
+- **Feature** AWS Transform for .NET now supports .NET 11 as a transformation target.
+- **Bug Fix** AWS Transform no longer stops responding after you answer a step review from the chat: it runs the local build verification the agent asks for next and keeps updating the job plan, worklogs and reports. If job updates fail repeatedly, the job plan now says that sync is paused instead of silently stopping.
+- **Bug Fix** AWS Transform now offers the transformation report and next steps as soon as the job produces them, and downloads the document when you open it if the IDE doesn't already hold it. Previously the buttons and the chat commands stayed hidden, saying the document wasn't ready, until the job was marked done.
+- **Bug Fix** AWS Transform: fixed being unable to sign in after a solution reload, with "the bearer token could not be sent to the language server", when Amazon Q is disabled.
+- **Bug Fix** AWS Transform: fixed Local Build Verification failing with errors naming .vbproj files that no longer exist, after a VB.NET solution's projects were converted to C#.
+- **Feature** AWS Transform (.NET) can now transform ASP.NET Web Site projects, the solution members that are a folder with no project file.
+
 ## 1.110.0.0 (2026-11-19)
 
 - **Feature** AWS Transform for .NET now supports .NET 11 as a transformation target.
