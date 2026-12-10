@@ -1,3 +1,7 @@
+## 1.112.0.0 (2026-12-10)
+
+- **Feature** AWS Transform for .NET now shows a warning when the selected target (.NET 8, 10 or 11) needs a newer .NET SDK than the one installed locally.
+
 ## 1.111.0.0 (2026-12-04)
 
 - **Bug Fix** AWS Transform for .NET: the checkpoint checkboxes in the Job Plan now show the same tooltip wording for a project and for a step, and say "checkpoint" like the rest of the view. Checkboxes that can't be changed now show a tooltip explaining why, for example an integration test project that can only be skipped from the chat, where they showed nothing before.
