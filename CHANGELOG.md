@@ -1,3 +1,8 @@
+## 1.113.0.0 (2026-12-17)
+
+- **Bug Fix** AWS Transform for .NET no longer hides your repository's Directory.Build.props when it adds one for a solution below the repository root, so builds that rely on it (for example to turn off central package management) keep working after a job starts.
+- **Bug Fix** Fix Visual Studio crashes in the IAM Identity Center and AWS Builder ID sign-in dialog. "Proceed to Browser" is now enabled once the sign-in page is ready, the dialog shows that it is preparing the sign-in page until then, and errors from opening the browser or cancelling are handled instead of closing Visual Studio.
+
 ## 1.112.0.0 (2026-12-10)
 
 - **Feature** AWS Transform for .NET now shows a warning when the selected target (.NET 8, 10 or 11) needs a newer .NET SDK than the one installed locally.
